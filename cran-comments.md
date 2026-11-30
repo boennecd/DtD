@@ -17,3 +17,5 @@ The regular hosted checks used `--as-cran --no-manual` with the incoming check d
 - Fedora Linux 44 (x86_64), R-devel r90998, GCC and G++ 16.2.1, ASan and UBSan with leak detection disabled. The check used `--as-cran --no-manual --no-build-vignettes`. 0 notes.
 - Fedora Linux 44 (x86_64), R-devel r90991, GCC and G++ 16.2.1, Valgrind 3.27.1 with origin tracking and full leak checks. 0 notes.
 - Ubuntu 26.04.1 LTS (x86_64), R-devel r90991, Clang 23.1.6. One check used ASan and UBSan with leak detection disabled. The other used UBSan. Both reported 0 notes.
+- macOS 15.2 (arm64), R 4.6.2, Apple Clang 17.0.0 and GNU Fortran 14.2.0. 0 notes.
+- devtools::check_win_devel(), devtools::check_win_release(), and devtools::check_win_oldrelease(). Archive note. 
